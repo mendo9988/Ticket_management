@@ -88,7 +88,7 @@ if (isset($_POST['login'])) {
                 <input type="password" name="password" id="password" required>
             </div>
 
-            <!-- CSRF Token -->
+            <!-- CSRF Token  -->
             <input type="hidden" name="csrf_token" value="<?php echo $_SESSION['csrf_token']; ?>">
 
             <button type="submit" name="login">Login</button>
